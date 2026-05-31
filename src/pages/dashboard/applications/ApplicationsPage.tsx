@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
-import { FileText, Clock, CheckCircle2, XCircle, AlertCircle, Eye, MapPin, Building2 } from 'lucide-react';
+import { FileText, CheckCircle2, XCircle, AlertCircle, Eye, MapPin, Building2 } from 'lucide-react';
 import { Card, Badge } from '@/components/ui';
 import { mockJobs, formatSalary } from '@/data/mock-jobs';
 import { getCompanyInitials, getCompanyColor } from '@/data/mock-companies';
@@ -64,7 +64,7 @@ export function ApplicationsPage() {
           ['interview', 'Interview', 'bg-accent-light text-accent'] as const,
           ['offer', 'Offer', 'bg-success-light text-success'] as const,
           ['rejected', 'Rejected', 'bg-danger-light text-danger'] as const,
-        ]).map(([key, label, color]) => (
+        ]).map(([key, label, _color]) => (
           <button key={key} onClick={() => setFilter(key)}
             className={`p-3 rounded-xl border text-center transition-all cursor-pointer ${
               filter === key ? 'border-accent bg-accent-light' : 'border-border bg-white hover:border-text-muted'

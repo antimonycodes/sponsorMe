@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
-import { Search, Building2, MapPin, Users, Briefcase, Globe, CheckCircle2, Clock, MoreHorizontal } from 'lucide-react';
+import { Search, Building2, MapPin, Users, Briefcase, MoreHorizontal } from 'lucide-react';
 import { Card, Badge, Button } from '@/components/ui';
 import { mockCompanies, getCompanyInitials, getCompanyColor } from '@/data/mock-companies';
 
@@ -56,7 +56,7 @@ export function CompaniesPage() {
               </div>
               <div className="flex items-center justify-between mt-4 pt-4 border-t border-border">
                 <div className="flex flex-wrap gap-1">
-                  {company.benefits.slice(0, 2).map((b) => <Badge key={b} variant="default" size="sm">{b}</Badge>)}
+                  {company.benefits?.slice(0, 2).map((b) => <Badge key={b} variant="default" size="sm">{b}</Badge>)}
                 </div>
                 <button className="p-1.5 text-text-muted hover:text-text-primary hover:bg-surface-hover rounded-lg cursor-pointer"><MoreHorizontal className="w-4 h-4" /></button>
               </div>

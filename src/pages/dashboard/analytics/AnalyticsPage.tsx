@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
-import { BarChart, Bar, LineChart, Line, AreaChart, Area, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer } from 'recharts';
-import { TrendingUp, Eye, FileText, Target, Users, ArrowUpRight } from 'lucide-react';
+import { BarChart, Bar, AreaChart, Area, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer } from 'recharts';
+import { Eye, FileText, Target, Users, ArrowUpRight } from 'lucide-react';
 import { Card, Badge } from '@/components/ui';
 
 const monthlyData = Array.from({ length: 6 }, (_, i) => ({

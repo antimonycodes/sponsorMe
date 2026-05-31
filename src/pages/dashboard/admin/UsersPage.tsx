@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
-import { Search, Users, Shield, Building2, Briefcase, MoreHorizontal, Ban, CheckCircle2, Clock } from 'lucide-react';
+import { Search, Users, Shield, Building2, Briefcase, MoreHorizontal, Clock } from 'lucide-react';
 import { Card, Badge, Button } from '@/components/ui';
 
 interface UserItem {

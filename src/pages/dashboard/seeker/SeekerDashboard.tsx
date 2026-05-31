@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
-import { Briefcase, FileText, Bookmark, TrendingUp, Clock, ArrowUpRight, MapPin } from 'lucide-react';
-import { Card, Badge, Button, Avatar } from '@/components/ui';
+import { FileText, Bookmark, TrendingUp, Clock, ArrowUpRight, MapPin } from 'lucide-react';
+import { Card, Button } from '@/components/ui';
 import { useAuthStore } from '@/store/authStore';
 import { useJobsStore } from '@/store/jobsStore';
 import { mockJobs, formatSalary, getTimeAgo } from '@/data/mock-jobs';

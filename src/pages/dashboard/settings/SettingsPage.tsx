@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
-import { User, Bell, Shield, Palette } from 'lucide-react';
+import { User, Bell, Shield } from 'lucide-react';
 import { Card, Button, Input } from '@/components/ui';
 import { useAuthStore } from '@/store/authStore';
 

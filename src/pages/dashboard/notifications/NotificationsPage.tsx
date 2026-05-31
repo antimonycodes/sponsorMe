@@ -1,8 +1,8 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import { Bell, BellOff, CalendarCheck, MessageSquare, FileText, Gift, AlertCircle, Clock, XCircle, Check, CheckCheck, Trash2 } from 'lucide-react';
-import { Card, Badge, Button } from '@/components/ui';
+import { BellOff, CalendarCheck, MessageSquare, FileText, Gift, AlertCircle, Clock, XCircle, Check, CheckCheck, Trash2 } from 'lucide-react';
+import { Card, Button } from '@/components/ui';
 import { mockNotifications, type NotificationType } from '@/data/mock-notifications';
 
 const typeConfig: Record<NotificationType, { icon: React.ReactNode; color: string; bg: string }> = {

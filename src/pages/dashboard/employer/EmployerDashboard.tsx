@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
-import { BarChart, Bar, LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, PieChart, Pie, Cell } from 'recharts';
-import { Briefcase, Users, Eye, TrendingUp, ArrowUpRight, Clock } from 'lucide-react';
+import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, PieChart, Pie, Cell } from 'recharts';
+import { Briefcase, Users, Eye, TrendingUp, Clock } from 'lucide-react';
 import { Card, Badge } from '@/components/ui';
 import { useAuthStore } from '@/store/authStore';
 

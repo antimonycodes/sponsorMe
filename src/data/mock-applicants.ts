@@ -1,4 +1,4 @@
-import type { Job } from '@/types';
+
 
 export interface MockApplicant {
   id: string;

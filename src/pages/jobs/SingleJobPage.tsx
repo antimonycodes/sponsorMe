@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { MapPin, Clock, DollarSign, Briefcase, Users, Globe, Bookmark, BookmarkCheck, ArrowLeft, Share2, Building2, Eye, FileText, TrendingUp, Star, ChevronDown, ChevronUp, Mail } from 'lucide-react';
+import { MapPin, Clock, DollarSign, Briefcase, Users, Globe, Bookmark, BookmarkCheck, ArrowLeft, Share2, Building2, Eye, FileText, TrendingUp, ChevronDown, ChevronUp, Mail } from 'lucide-react';
 import { Button, Badge, Card, Container } from '@/components/ui';
 import { Navbar } from '@/features/landing/Navbar';
 import { Footer } from '@/features/landing/Footer';

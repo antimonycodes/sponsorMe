@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Briefcase, MapPin, DollarSign, FileText, CheckCircle2 } from 'lucide-react';
-import { Card, Button, Input, Badge } from '@/components/ui';
+import { Card, Button, Input } from '@/components/ui';
 
 const jobTypes = ['Full-time', 'Part-time', 'Contract', 'Freelance', 'Internship'];
 const levels = ['Entry', 'Mid', 'Senior', 'Lead', 'Executive'];

@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Bookmark, BookmarkCheck, Trash2, MapPin, Clock, Briefcase } from 'lucide-react';
+import { Bookmark, Trash2, MapPin, Clock, Briefcase } from 'lucide-react';
 import { Card, Badge, Button } from '@/components/ui';
 import { useJobsStore } from '@/store/jobsStore';
 import { mockJobs, formatSalary, getTimeAgo } from '@/data/mock-jobs';

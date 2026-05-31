@@ -5,7 +5,7 @@ import {
   Bell, Search, Menu, X, LogOut, ChevronLeft, Bookmark, MessageSquare,
 } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { Avatar, Logo, Button } from '@/components/ui';
+import { Avatar, Logo } from '@/components/ui';
 import { useAuthStore } from '@/store/authStore';
 import { useUIStore } from '@/store/uiStore';
 import { cn } from '@/utils/cn';

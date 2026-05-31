@@ -1,9 +1,8 @@
 import { useState, useRef, useEffect } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
-import { Search, Send, ArrowLeft, Briefcase, MoreHorizontal, Phone, Video, Paperclip, Smile, Circle } from 'lucide-react';
-import { Card, Badge, Button } from '@/components/ui';
+import { motion } from 'framer-motion';
+import { Search, Send, ArrowLeft, Briefcase, MoreHorizontal, Phone, Video, Paperclip, Smile } from 'lucide-react';
+import { Badge, Button } from '@/components/ui';
 import { mockConversations, type Conversation, type Message } from '@/data/mock-messages';
-import { useAuthStore } from '@/store/authStore';
 
 function ConversationList({
   conversations,
@@ -89,7 +88,6 @@ function ChatView({ conversation, onBack }: { conversation: Conversation; onBack
   const [messages, setMessages] = useState<Message[]>(conversation.messages);
   const [input, setInput] = useState('');
   const bottomRef = useRef<HTMLDivElement>(null);
-  const user = useAuthStore((s) => s.user);
 
   useEffect(() => {
     setMessages(conversation.messages);

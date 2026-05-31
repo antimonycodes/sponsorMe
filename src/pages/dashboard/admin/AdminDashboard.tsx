@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { BarChart, Bar, LineChart, Line, AreaChart, Area, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer } from 'recharts';
+import { BarChart, Bar, AreaChart, Area, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer } from 'recharts';
 import { Users, Briefcase, Building2, DollarSign, ArrowUpRight, ArrowDownRight, Activity } from 'lucide-react';
 import { Card, Badge } from '@/components/ui';
 import { useAuthStore } from '@/store/authStore';

@@ -1,10 +1,10 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import { Search, ChevronDown, ChevronRight, Eye, FileText, TrendingUp, Users, MapPin, Clock, Star, Mail, Globe, Briefcase, MessageSquare } from 'lucide-react';
+import { Search, ChevronDown, ChevronRight, Eye, FileText, TrendingUp, Users, MapPin, Clock, Star, Mail, Globe, Briefcase } from 'lucide-react';
 import { Card, Badge, Button } from '@/components/ui';
 import { getAllApplicantsByJob, type MockApplicant } from '@/data/mock-applicants';
-import { mockJobs, formatSalary, getTimeAgo } from '@/data/mock-jobs';
+import { mockJobs, getTimeAgo } from '@/data/mock-jobs';
 import { getCompanyInitials, getCompanyColor } from '@/data/mock-companies';
 
 const statusVariant: Record<string, 'default' | 'accent' | 'success' | 'warning' | 'danger'> = {

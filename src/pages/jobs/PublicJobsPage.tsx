@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { Search, MapPin, SlidersHorizontal, Bookmark, BookmarkCheck, Clock, X, ArrowLeft } from 'lucide-react';
+import { Search, MapPin, SlidersHorizontal, Bookmark, BookmarkCheck, Clock, X } from 'lucide-react';
 import { Button, Badge, Card, Container } from '@/components/ui';
 import { Navbar } from '@/features/landing/Navbar';
 import { Footer } from '@/features/landing/Footer';
